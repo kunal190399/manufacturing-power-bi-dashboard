@@ -2,7 +2,36 @@
 
 Which coated-fabric orders protect gross margin, and how efficiently does the coating line run? This Power BI portfolio uses a small, synthetic ERP and CRM dataset with an invoice, credit note, shift, daily stock balances and changing sales opportunities. The short window makes each result reproducible by hand.
 
-![Reconciled manufacturing KPI figures for 1–2 April 2026](docs/kpi-preview.png)
+## Dashboard gallery
+
+These three previews use the page layouts in the published PBIX files and the reconciled data for **1–2 April 2026**. The combined **Manufacturing Dashboard** contains all three pages. The standalone commercial and operations reports use the same detail pages.
+
+### Executive overview · Manufacturing Dashboard
+
+![Executive overview showing five KPIs, invoice sales and cost by product, line utilisation and daily stock value](docs/dashboards/executive-overview.png)
+
+Read the cards together: gross margin is **40%** after the credit note, while **£4,000** remains in the weighted sales pipeline at the cutoff. The two stock balances, £500 and £580, explain the **1.0 inventory turn**: £540 in invoiced cost divided by £540 in average stock.
+
+### Sales and margin · Commercial Performance
+
+![Sales and margin page showing the invoice, credit note and opportunity snapshots behind the margin and pipeline cards](docs/dashboards/sales-and-margin.png)
+
+The £100 credit reduces the £1,000 invoice to **£900 net sales** and reverses £60 of the original £600 cost. The resulting £360 gross profit gives the 40% margin. In the CRM table, deal A’s latest open snapshot contributes £8,000 × 50% = **£4,000**. Move the end date to 3 April in Power BI to see pipeline drop to **£0** when the deal closes.
+
+### Line performance · Manufacturing Operations
+
+![Line performance page showing OEE, production yield, inventory turns, coating output and shift detail](docs/dashboards/line-performance.png)
+
+The line produced **720 first-pass good metres** from 800 input metres, giving **90% yield**. At its ideal speed of two metres per minute, that good output represents 360 minutes of the 480 planned, giving **75% OEE**. The shift table records another 12 metres recovered through rework.
+
+<details>
+<summary>Power BI Desktop screenshot from the four-KPI build</summary>
+
+![Earlier Power BI Desktop canvas with gross margin, production yield, OEE and inventory turns](docs/dashboards/desktop-checkpoint.png)
+
+This native capture shows the report during development, before the weighted pipeline card and the two detail pages were added. The three finished-page images above are rendered previews.
+
+</details>
 
 ## Open a report
 
